@@ -1,0 +1,11 @@
+{
+  "title": "Ashish Thengari | Software Developer & Team Lead",
+  "description": "Professional portfolio of Ashish Thengari, a software developer and team lead building enterprise applications for commodity trading, logistics, and dealerships.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
