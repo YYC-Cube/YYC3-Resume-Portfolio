@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 一位全栈工程师（Team Lead · CTRM 与物流系统）的英文交互式在线简历单页：Experience 两段工作经历（Fendahl Technology / Excellon Software）、Technical skills 三组技能卡（应用开发 / 数据库 / 交付运维）、Education & certifications 学历与认证，以及 mailto 联系区。深紫工作台风格，纯静态零依赖数据。React 19 + Vite 8 + Tailwind CSS 4。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
