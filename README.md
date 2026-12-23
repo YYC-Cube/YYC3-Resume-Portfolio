@@ -24,6 +24,21 @@
 
 一位全栈工程师（Team Lead · CTRM 与物流系统）的英文交互式在线简历单页：Experience 两段工作经历（Fendahl Technology / Excellon Software）、Technical skills 三组技能卡（应用开发 / 数据库 / 交付运维）、Education & certifications 学历与认证，以及 mailto 联系区。深紫工作台风格，纯静态零依赖数据。React 19 + Vite 8 + Tailwind CSS 4。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
+## 🌍 设计语言 · Design Language
+
+**双语全局全维度覆盖 / Bilingual global coverage in all dimensions**
+
+- 当前语种 / Current language：**中文 / Chinese**（默认显示 / default display）
+- 副语种 / Secondary language：English
+- 可安装 YYC³ 自研语言包 / Installable YYC³ self-developed i18n package：
+
+```bash
+npm i @yyc3/i18n-core
+```
+
+> `@yyc3/i18n-core` 是 YYC³（YanYuCloudCube）智能应用链中的国际化基础设施层，为整个生态提供多语言、AI 翻译、MCP 协议集成能力——YYC³ 生态「五高五标五化五维」核心理念在国际化领域的具体落地。
+> `@yyc3/i18n-core` is the i18n infrastructure layer of the YYC³ (YanYuCloudCube) intelligent application chain, providing multilingual support, AI translation and MCP protocol integration — a concrete implementation of the YYC³ "Five-High, Five-Standard, Five-Transformation, Five-Dimension" philosophy.
+
 ## 特性
 
 - **单页简历**（`src/App.tsx`）：Experience / Skills / Education 三锚点导航 + hero 简介，`aria-labelledby` 语义分区与编号章节标题。
