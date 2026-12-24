@@ -1,11 +1,15 @@
 {
-  "title": "Ashish Thengari | Software Developer & Team Lead",
-  "description": "Professional portfolio of Ashish Thengari, a software developer and team lead building enterprise applications for commodity trading, logistics, and dealerships.",
+  "title": "Ashish Thengari · YYC³ 简历作品集",
+  "description": "软件开发者与团队负责人的专业简历与项目作品集。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
